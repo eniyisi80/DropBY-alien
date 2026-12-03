@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "hoverdrop",
+  "version": "1.0.0",
+  "name": "Hover Drop",
+  "description": "Ctrl+Q basili tutup mouseyi itemlerin uzerinde gezdir, hepsi yere atilsin.",
+  "environment": "client",
+  "mixins": ["hoverdrop.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  }
+}
